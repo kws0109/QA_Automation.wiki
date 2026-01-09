@@ -22,6 +22,7 @@
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
 * [[ui-refactoring-patch]] - Header 간소화 및 레거시 코드 제거
 * [[template-name-error-message]] - 이미지 인식 에러 메시지 개선
+* [[device-dashboard-ui-improvement]] - 디바이스 대시보드 UI 개선
 
 ---
 
