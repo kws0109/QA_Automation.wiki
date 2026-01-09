@@ -8,6 +8,7 @@
 
 * [[phase2-retrospective]] - 다중 디바이스 지원, 병렬 실행
 * [[phase3-retrospective]] - 통합 리포트, 비디오 녹화
+* [[phase4-scheduling-retrospective]] - 스케줄링 (예약/반복 실행)
 
 ---
 
