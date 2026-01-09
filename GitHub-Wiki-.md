@@ -6,20 +6,18 @@
 
 ## 개요
 
-��� �߰�/���� �� GitHub Wiki�� �ڵ����� �����丮�� ����ϴ� ����� �����߽��ϴ�.
+��� �߰�/���� �� GitHub Wiki�� �ڵ����� �����丮�� ����ϴ� ���
 
 ## 변경 사항
 
 - WikiService ����
 - Wiki API ���Ʈ �߰�
-- ȯ�溯�� ���� �߰�
 
 ## 영향 받는 파일
 
 ```
 backend/src/services/wikiService.ts
 backend/src/routes/wiki.ts
-backend/src/index.ts
 ```
 
 ## 사용 방법
