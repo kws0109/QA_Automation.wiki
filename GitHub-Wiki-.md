@@ -10,9 +10,9 @@
 
 ## 변경 사항
 
-- WikiService ���� (backend/src/services/wikiService.ts)
-- Wiki API ���Ʈ �߰� (backend/src/routes/wiki.ts)
-- ȯ�溯�� ���� �߰� (.env.example)
+- WikiService ����
+- Wiki API ���Ʈ �߰�
+- ȯ�溯�� ���� �߰�
 
 ## 영향 받는 파일
 
@@ -20,7 +20,6 @@
 backend/src/services/wikiService.ts
 backend/src/routes/wiki.ts
 backend/src/index.ts
-backend/.env.example
 ```
 
 ## 사용 방법
