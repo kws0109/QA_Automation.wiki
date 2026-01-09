@@ -21,6 +21,7 @@
 * [[github-wiki-feature]] - 회고록 자동 Wiki 게시
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
 * [[ui-refactoring-patch]] - Header 간소화 및 레거시 코드 제거
+* [[template-name-error-message]] - 이미지 인식 에러 메시지 개선
 
 ---
 

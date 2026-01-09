@@ -19,3 +19,4 @@
 * [[github-wiki-feature]]
 * [[video-timeline-feature]]
 * [[ui-refactoring-patch]]
+* [[template-name-error-message]]
