@@ -32,6 +32,7 @@
 * [[tree-context-menu]] - 트리 컨텍스트 메뉴 (카테고리 관리)
 * [[tree-drag-drop]] - 드래그 앤 드롭 시나리오 이동
 * [[tree-search-filter]] - 트리 검색/필터 기능
+* [[scenario-flow-summary]] - 시나리오 흐름 텍스트 요약 (테스트 케이스 변환 기반)
 
 ---
 
