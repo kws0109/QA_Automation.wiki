@@ -26,6 +26,7 @@
 * [[template-name-error-message]] - 이미지 인식 에러 메시지 개선
 * [[device-dashboard-ui-improvement]] - 디바이스 대시보드 UI 개선
 * [[device-storage-feature]] - 디바이스 정보 영구 저장 및 실시간 모니터링
+* [[device-realtime-preview]] - 디바이스 실시간 프리뷰 패널
 
 ---
 

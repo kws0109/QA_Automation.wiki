@@ -24,3 +24,4 @@
 * [[template-name-error-message]]
 * [[device-dashboard-ui-improvement]]
 * [[device-storage-feature]]
+* [[device-realtime-preview]]
