@@ -30,6 +30,12 @@
 
 ---
 
+## 버그 수정
+
+* [[session-health-check-fix]] - 세션 유효성 검사 강화 (죽은 세션 자동 정리)
+
+---
+
 ## 기술 스택
 
 * **Frontend**: React 18, TypeScript, Vite

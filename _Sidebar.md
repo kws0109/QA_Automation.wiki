@@ -25,3 +25,8 @@
 * [[device-dashboard-ui-improvement]]
 * [[device-storage-feature]]
 * [[device-realtime-preview]]
+
+---
+
+### 버그 수정
+* [[session-health-check-fix]]
