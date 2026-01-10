@@ -12,6 +12,8 @@
 ---
 
 ### 기능 회고록
+* [[tab-switching-performance]]
+* [[session-management-improvements]]
 * [[node-label-feature]]
 * [[terminate-app-feature]]
 * [[scenario-save-feature]]
