@@ -29,6 +29,7 @@
 * [[scenario-tree-explorer]]
 * [[tree-context-menu]]
 * [[tree-drag-drop]]
+* [[tree-search-filter]]
 
 ---
 
