@@ -21,3 +21,4 @@
 * [[ui-refactoring-patch]]
 * [[template-name-error-message]]
 * [[device-dashboard-ui-improvement]]
+* [[device-storage-feature]]
