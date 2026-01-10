@@ -34,6 +34,7 @@
 * [[tree-search-filter]] - 트리 검색/필터 기능
 * [[scenario-flow-summary]] - 시나리오 흐름 텍스트 요약 (테스트 케이스 변환 기반)
 * [[test-execution-refactoring]] - 테스트 실행 시스템 리팩토링 (Who/What/When 패러다임)
+* [[test-execution-panel-ui]] - 테스트 실행 패널 UI 리팩토링 (가로 배치, 필터링)
 
 ---
 

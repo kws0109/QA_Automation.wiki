@@ -32,6 +32,7 @@
 * [[tree-search-filter]]
 * [[scenario-flow-summary]]
 * [[test-execution-refactoring]]
+* [[test-execution-panel-ui]]
 
 ---
 
