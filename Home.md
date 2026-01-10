@@ -30,6 +30,7 @@
 * [[package-workflow-modal-separation]] - 패키지 기반 워크플로우 및 시나리오 모달 분리
 * [[scenario-tree-explorer]] - 시나리오 트리 탐색기 UI
 * [[tree-context-menu]] - 트리 컨텍스트 메뉴 (카테고리 관리)
+* [[tree-drag-drop]] - 드래그 앤 드롭 시나리오 이동
 
 ---
 
