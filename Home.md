@@ -39,6 +39,7 @@
 ## 버그 수정
 
 * [[session-health-check-fix]] - 세션 유효성 검사 강화 (죽은 세션 자동 정리)
+* [[template-image-path-fix]] - 패키지별 템플릿 이미지 경로 수정
 
 ---
 
