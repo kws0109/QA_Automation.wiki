@@ -14,6 +14,8 @@
 
 ## 기능 회고록
 
+* [[tab-switching-performance]] - 탭 전환 성능 최적화 (State Lifting, CSS display:none)
+* [[session-management-improvements]] - 세션 관리 개선 (중복 생성 방지, DevicePreview 연결 UI)
 * [[node-label-feature]] - 플로우차트 노드에 사용자 정의 라벨 추가
 * [[terminate-app-feature]] - terminateApp 액션으로 앱 강제 종료
 * [[scenario-save-feature]] - 시나리오 저장/덮어쓰기 기능
