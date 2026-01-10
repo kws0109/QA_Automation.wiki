@@ -25,6 +25,7 @@
 * [[device-dashboard-ui-improvement]]
 * [[device-storage-feature]]
 * [[device-realtime-preview]]
+* [[package-workflow-modal-separation]]
 
 ---
 
