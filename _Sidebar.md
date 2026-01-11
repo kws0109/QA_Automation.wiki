@@ -53,6 +53,7 @@
 * [[template-name-error-message]]
 * [[template-image-path-fix]]
 * [[image-recognition-enhancement-plan]]
+* [[opencv-native-installation]]
 
 ---
 

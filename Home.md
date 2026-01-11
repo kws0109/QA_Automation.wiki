@@ -58,6 +58,7 @@
 * [[template-name-error-message]] - 이미지 인식 에러 메시지 개선
 * [[template-image-path-fix]] - 패키지별 템플릿 이미지 경로 수정
 * [[image-recognition-enhancement-plan]] - 이미지 인식 고도화 계획 (게임 엔진 앱 대응)
+* [[opencv-native-installation]] - OpenCV 네이티브 버전 설치 (WASM → Native)
 
 ---
 
