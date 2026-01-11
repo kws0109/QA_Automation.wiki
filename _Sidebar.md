@@ -52,6 +52,7 @@
 * [[terminate-app-feature]]
 * [[template-name-error-message]]
 * [[template-image-path-fix]]
+* [[image-recognition-enhancement-plan]]
 
 ---
 
