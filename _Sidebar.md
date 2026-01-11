@@ -18,6 +18,7 @@
 * [[device-dashboard-ui-improvement]]
 * [[device-storage-feature]]
 * [[device-realtime-preview]]
+* [[device-name-display]]
 
 ---
 
