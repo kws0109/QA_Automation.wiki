@@ -59,6 +59,7 @@
 ### UI/성능 최적화
 * [[tab-switching-performance]]
 * [[ui-refactoring-patch]]
+* [[test-execution-performance]]
 
 ---
 

@@ -66,6 +66,7 @@
 
 * [[tab-switching-performance]] - 탭 전환 성능 최적화 (State Lifting, CSS display:none)
 * [[ui-refactoring-patch]] - Header 간소화 및 레거시 코드 제거
+* [[test-execution-performance]] - 테스트 실행 시작 성능 최적화 (병렬화, 즉시 피드백)
 
 ---
 
