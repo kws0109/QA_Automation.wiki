@@ -47,6 +47,7 @@
 * [[scenario-interval-feature]] - 시나리오 간 인터벌 설정 기능
 * [[image-matching-debug-and-test-ui-refactor]] - 이미지 매칭 디버깅 개선 및 테스트 실행 UI 리팩토링
 * [[multi-user-test-queue-system]] - 다중 사용자 테스트 큐 시스템 (디바이스 잠금, 대기열)
+* [[multi-user-implementation-plan]] - 다중 사용자 구현 계획 (Step-by-Step)
 * [[parallel-test-execution-architecture]] - 다중 테스트 병렬 실행 아키텍처 (가용성 우선 디스패치)
 
 ---
