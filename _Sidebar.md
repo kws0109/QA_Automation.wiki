@@ -11,37 +11,57 @@
 
 ---
 
-### 기능 회고록
-* [[tab-switching-performance]]
+### 세션/디바이스 관리
 * [[session-management-improvements]]
-* [[node-label-feature]]
-* [[terminate-app-feature]]
-* [[scenario-save-feature]]
-* [[new-scenario-feature]]
-* [[github-wiki-feature]]
-* [[video-timeline-feature]]
-* [[ui-refactoring-patch]]
-* [[template-name-error-message]]
+* [[session-health-check-fix]]
+* [[legacy-singleton-driver-removal]]
 * [[device-dashboard-ui-improvement]]
 * [[device-storage-feature]]
 * [[device-realtime-preview]]
-* [[package-workflow-modal-separation]]
+
+---
+
+### 시나리오 편집
+* [[scenario-save-feature]]
+* [[new-scenario-feature]]
+* [[scenario-modal-refactoring]]
 * [[scenario-tree-explorer]]
 * [[tree-context-menu]]
 * [[tree-drag-drop]]
 * [[tree-search-filter]]
 * [[scenario-flow-summary]]
-* [[test-execution-refactoring]]
-* [[test-execution-panel-ui]]
-* [[scenario-modal-refactoring]]
-* [[scenario-execution-tab]]
-* [[image-matching-debug-and-test-ui-refactor]]
-* [[scenario-interval-feature]]
-* [[legacy-singleton-driver-removal]]
+* [[node-label-feature]]
+* [[package-workflow-modal-separation]]
 
 ---
 
-### 버그 수정
-* [[session-health-check-fix]]
+### 테스트 실행 시스템
+* [[test-execution-refactoring]]
+* [[test-execution-panel-ui]]
+* [[scenario-execution-tab]]
+* [[scenario-interval-feature]]
+* [[image-matching-debug-and-test-ui-refactor]]
+
+---
+
+### 액션/이미지 인식
+* [[terminate-app-feature]]
+* [[template-name-error-message]]
 * [[template-image-path-fix]]
+
+---
+
+### 리포트/비디오
+* [[video-timeline-feature]]
+
+---
+
+### UI/성능 최적화
+* [[tab-switching-performance]]
+* [[ui-refactoring-patch]]
+
+---
+
+### 개발 도구/인프라
+* [[github-wiki-feature]]
 * [[eslint-setup-and-launchapp-fix]]

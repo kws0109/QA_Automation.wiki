@@ -12,41 +12,66 @@
 
 ---
 
-## 기능 회고록
+## 세션/디바이스 관리
 
-* [[tab-switching-performance]] - 탭 전환 성능 최적화 (State Lifting, CSS display:none)
 * [[session-management-improvements]] - 세션 관리 개선 (중복 생성 방지, DevicePreview 연결 UI)
-* [[node-label-feature]] - 플로우차트 노드에 사용자 정의 라벨 추가
-* [[terminate-app-feature]] - terminateApp 액션으로 앱 강제 종료
-* [[scenario-save-feature]] - 시나리오 저장/덮어쓰기 기능
-* [[new-scenario-feature]] - 캔버스 초기화 및 새 시나리오 생성
-* [[github-wiki-feature]] - 회고록 자동 Wiki 게시
-* [[video-timeline-feature]] - 비디오 타임라인 마커 기능
-* [[ui-refactoring-patch]] - Header 간소화 및 레거시 코드 제거
-* [[template-name-error-message]] - 이미지 인식 에러 메시지 개선
+* [[session-health-check-fix]] - 세션 유효성 검사 강화 (죽은 세션 자동 정리)
+* [[legacy-singleton-driver-removal]] - 레거시 싱글톤 Driver 코드 제거 및 세션 검증 강화
 * [[device-dashboard-ui-improvement]] - 디바이스 대시보드 UI 개선
 * [[device-storage-feature]] - 디바이스 정보 영구 저장 및 실시간 모니터링
 * [[device-realtime-preview]] - 디바이스 실시간 프리뷰 패널
-* [[package-workflow-modal-separation]] - 패키지 기반 워크플로우 및 시나리오 모달 분리
+
+---
+
+## 시나리오 편집
+
+* [[scenario-save-feature]] - 시나리오 저장/덮어쓰기 기능
+* [[new-scenario-feature]] - 캔버스 초기화 및 새 시나리오 생성
+* [[scenario-modal-refactoring]] - 시나리오 모달 리팩토링 (불러오기/새로 만들기 분리)
 * [[scenario-tree-explorer]] - 시나리오 트리 탐색기 UI
 * [[tree-context-menu]] - 트리 컨텍스트 메뉴 (카테고리 관리)
 * [[tree-drag-drop]] - 드래그 앤 드롭 시나리오 이동
 * [[tree-search-filter]] - 트리 검색/필터 기능
 * [[scenario-flow-summary]] - 시나리오 흐름 텍스트 요약 (테스트 케이스 변환 기반)
-* [[test-execution-refactoring]] - 테스트 실행 시스템 리팩토링 (Who/What/When 패러다임)
-* [[test-execution-panel-ui]] - 테스트 실행 패널 UI 리팩토링 (가로 배치, 필터링)
-* [[scenario-modal-refactoring]] - 시나리오 모달 리팩토링 (불러오기/새로 만들기 분리)
-* [[scenario-execution-tab]] - 시나리오 실행 탭 구현
-* [[image-matching-debug-and-test-ui-refactor]] - 이미지 매칭 디버깅 개선 및 테스트 실행 UI 리팩토링
-* [[scenario-interval-feature]] - 시나리오 간 인터벌 설정 기능
-* [[legacy-singleton-driver-removal]] - 레거시 싱글톤 Driver 코드 제거 및 세션 검증 강화
+* [[node-label-feature]] - 플로우차트 노드에 사용자 정의 라벨 추가
+* [[package-workflow-modal-separation]] - 패키지 기반 워크플로우 및 시나리오 모달 분리
 
 ---
 
-## 버그 수정
+## 테스트 실행 시스템
 
-* [[session-health-check-fix]] - 세션 유효성 검사 강화 (죽은 세션 자동 정리)
+* [[test-execution-refactoring]] - 테스트 실행 시스템 리팩토링 (Who/What/When 패러다임)
+* [[test-execution-panel-ui]] - 테스트 실행 패널 UI 리팩토링 (가로 배치, 필터링)
+* [[scenario-execution-tab]] - 시나리오 실행 탭 구현
+* [[scenario-interval-feature]] - 시나리오 간 인터벌 설정 기능
+* [[image-matching-debug-and-test-ui-refactor]] - 이미지 매칭 디버깅 개선 및 테스트 실행 UI 리팩토링
+
+---
+
+## 액션/이미지 인식
+
+* [[terminate-app-feature]] - terminateApp 액션으로 앱 강제 종료
+* [[template-name-error-message]] - 이미지 인식 에러 메시지 개선
 * [[template-image-path-fix]] - 패키지별 템플릿 이미지 경로 수정
+
+---
+
+## 리포트/비디오
+
+* [[video-timeline-feature]] - 비디오 타임라인 마커 기능
+
+---
+
+## UI/성능 최적화
+
+* [[tab-switching-performance]] - 탭 전환 성능 최적화 (State Lifting, CSS display:none)
+* [[ui-refactoring-patch]] - Header 간소화 및 레거시 코드 제거
+
+---
+
+## 개발 도구/인프라
+
+* [[github-wiki-feature]] - 회고록 자동 Wiki 게시
 * [[eslint-setup-and-launchapp-fix]] - ESLint 설정 및 launchApp packageName 버그 수정
 
 ---
