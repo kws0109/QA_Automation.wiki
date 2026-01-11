@@ -38,6 +38,7 @@
 * [[scenario-modal-refactoring]] - 시나리오 모달 리팩토링 (불러오기/새로 만들기 분리)
 * [[scenario-execution-tab]] - 시나리오 실행 탭 구현
 * [[image-matching-debug-and-test-ui-refactor]] - 이미지 매칭 디버깅 개선 및 테스트 실행 UI 리팩토링
+* [[scenario-interval-feature]] - 시나리오 간 인터벌 설정 기능
 
 ---
 

@@ -36,6 +36,7 @@
 * [[scenario-modal-refactoring]]
 * [[scenario-execution-tab]]
 * [[image-matching-debug-and-test-ui-refactor]]
+* [[scenario-interval-feature]]
 
 ---
 
