@@ -37,6 +37,7 @@
 * [[scenario-execution-tab]]
 * [[image-matching-debug-and-test-ui-refactor]]
 * [[scenario-interval-feature]]
+* [[legacy-singleton-driver-removal]]
 
 ---
 
