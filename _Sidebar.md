@@ -63,6 +63,7 @@
 * [[tab-switching-performance]]
 * [[ui-refactoring-patch]]
 * [[test-execution-performance]]
+* [[device-loading-optimization]]
 
 ---
 
