@@ -49,6 +49,7 @@
 * [[multi-user-test-queue-system]] - 다중 사용자 테스트 큐 시스템 (디바이스 잠금, 대기열)
 * [[multi-user-implementation-plan]] - 다중 사용자 구현 계획 (Step-by-Step)
 * [[parallel-test-execution-architecture]] - 다중 테스트 병렬 실행 아키텍처 (가용성 우선 디스패치)
+* [[legacy-parallel-executor-removal]] - 레거시 parallelExecutor 제거 계획 (큐 시스템 통합)
 
 ---
 
