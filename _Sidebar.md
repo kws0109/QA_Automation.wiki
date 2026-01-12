@@ -46,6 +46,7 @@
 * [[multi-user-implementation-plan]]
 * [[parallel-test-execution-architecture]]
 * [[legacy-parallel-executor-removal]]
+* [[split-execution-and-device-selection]]
 
 ---
 
