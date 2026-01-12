@@ -47,6 +47,7 @@
 * [[parallel-test-execution-architecture]]
 * [[legacy-parallel-executor-removal]]
 * [[split-execution-and-device-selection]]
+* [[queue-sidebar-progress-refactor]]
 
 ---
 
