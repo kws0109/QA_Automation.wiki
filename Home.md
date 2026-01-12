@@ -68,6 +68,7 @@
 ## 리포트/비디오
 
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
+* [[test-reports-video-recording]] - TestReports 비디오 녹화 및 ParallelReports 삭제
 
 ---
 

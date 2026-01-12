@@ -62,6 +62,7 @@
 
 ### 리포트/비디오
 * [[video-timeline-feature]]
+* [[test-reports-video-recording]]
 
 ---
 
