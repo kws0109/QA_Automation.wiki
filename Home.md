@@ -93,6 +93,12 @@
 
 ---
 
+## 전환 계획
+
+* [[platform-expansion-plan]] - 플랫폼 확장 계획 (iOS 지원, 에이전트 앱 방식)
+
+---
+
 ## 기술 스택
 
 * **Frontend**: React 18, TypeScript, Vite

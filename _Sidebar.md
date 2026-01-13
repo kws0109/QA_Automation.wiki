@@ -82,3 +82,8 @@
 ### 개발 도구/인프라
 * [[github-wiki-feature]]
 * [[eslint-setup-and-launchapp-fix]]
+
+---
+
+### 전환 계획
+* [[platform-expansion-plan]]
