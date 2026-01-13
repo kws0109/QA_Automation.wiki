@@ -72,6 +72,7 @@
 * [[per-scenario-video-recording]] - 시나리오별 개별 비디오 녹화
 * [[video-timeline-compatibility-fix]] - 비디오 타임라인 호환성 수정 (duration 단위, 툴팁)
 * [[step-grouping-wait-actions]] - 대기 액션 스텝 그룹화 (테이블 간소화)
+* [[video-seek-navigation]] - 비디오 시점 이동 (마커/테이블 행 클릭)
 
 ---
 
