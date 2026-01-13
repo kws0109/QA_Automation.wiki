@@ -67,13 +67,13 @@
 
 ## 리포트/비디오
 
+* [[metrics-dashboard]] - 통합 메트릭 대시보드 (KPI, 성공률 추이, 실패 패턴)
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
 * [[test-reports-video-recording]] - TestReports 비디오 녹화 및 ParallelReports 삭제
 * [[per-scenario-video-recording]] - 시나리오별 개별 비디오 녹화
 * [[video-timeline-compatibility-fix]] - 비디오 타임라인 호환성 수정 (duration 단위, 툴팁)
 * [[step-grouping-wait-actions]] - 대기 액션 스텝 그룹화 (테이블 간소화)
 * [[video-seek-navigation]] - 비디오 시점 이동 (마커/테이블 행 클릭)
-* [[highlight-screenshot-refactor]] - 하이라이트 스크린샷 리팩토링 (이벤트 기반, 50대 확장성)
 
 ---
 
@@ -90,12 +90,6 @@
 
 * [[github-wiki-feature]] - 회고록 자동 Wiki 게시
 * [[eslint-setup-and-launchapp-fix]] - ESLint 설정 및 launchApp packageName 버그 수정
-
----
-
-## 전환 계획
-
-* [[platform-expansion-plan]] - 플랫폼 확장 계획 (iOS 지원, 에이전트 앱 방식)
 
 ---
 

@@ -61,13 +61,13 @@
 ---
 
 ### 리포트/비디오
+* [[metrics-dashboard]]
 * [[video-timeline-feature]]
 * [[test-reports-video-recording]]
 * [[per-scenario-video-recording]]
 * [[video-timeline-compatibility-fix]]
 * [[step-grouping-wait-actions]]
 * [[video-seek-navigation]]
-* [[highlight-screenshot-refactor]]
 
 ---
 
@@ -82,8 +82,3 @@
 ### 개발 도구/인프라
 * [[github-wiki-feature]]
 * [[eslint-setup-and-launchapp-fix]]
-
----
-
-### 전환 계획
-* [[platform-expansion-plan]]
