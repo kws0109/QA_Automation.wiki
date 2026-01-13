@@ -64,6 +64,7 @@
 * [[video-timeline-feature]]
 * [[test-reports-video-recording]]
 * [[per-scenario-video-recording]]
+* [[video-timeline-compatibility-fix]]
 
 ---
 

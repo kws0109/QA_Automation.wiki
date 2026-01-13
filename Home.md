@@ -70,6 +70,7 @@
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
 * [[test-reports-video-recording]] - TestReports 비디오 녹화 및 ParallelReports 삭제
 * [[per-scenario-video-recording]] - 시나리오별 개별 비디오 녹화
+* [[video-timeline-compatibility-fix]] - 비디오 타임라인 호환성 수정 (duration 단위, 툴팁)
 
 ---
 
