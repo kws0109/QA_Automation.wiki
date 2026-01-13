@@ -89,6 +89,37 @@ const groupStepsByNode = (steps: StepResult[]): StepGroup[] => {
 }
 ```
 
+### 5. Backend: testExecutor에 waiting 상태 기록 추가
+
+**파일**: `backend/src/services/testExecutor.ts`
+
+기존 parallelExecutor에만 있던 대기 액션 waiting 상태 기록 로직을 testExecutor에 이식:
+
+```typescript
+// 대기 액션인지 확인
+const waitActions = [
+  'waitUntilExists', 'waitUntilGone',
+  'waitUntilTextExists', 'waitUntilTextGone',
+  'waitUntilImage', 'waitUntilImageGone'
+];
+const actionType = currentNode.params?.actionType as string | undefined;
+const isWaitAction = currentNode.type === 'action' &&
+  actionType && waitActions.includes(actionType);
+
+// 대기 액션인 경우: waiting 상태 먼저 기록
+if (isWaitAction) {
+  steps.push({
+    nodeId: currentNode.id,
+    nodeName: currentNode.label || currentNode.type,
+    nodeType: currentNode.type,
+    status: 'waiting',
+    startTime: new Date().toISOString(),
+  });
+
+  this._emit('test:device:node', { ...nodeInfo, status: 'waiting' });
+}
+```
+
 ---
 
 ## 동작 방식
@@ -117,6 +148,7 @@ const groupStepsByNode = (steps: StepResult[]): StepGroup[] => {
 ## 영향 받는 파일
 
 ```
+backend/src/services/testExecutor.ts                 # waiting 상태 기록 로직
 frontend/src/components/TestReports/TestReports.tsx  # StepGroup, groupStepsByNode, 테이블 렌더링
 frontend/src/components/TestReports/TestReports.css  # .waiting-indicator 스타일
 ```
@@ -135,6 +167,7 @@ frontend/src/components/TestReports/TestReports.css  # .waiting-indicator 스타
 ## 커밋 내역
 
 1. `8bca34e` - feat: 테스트 리포트에서 대기 액션 스텝 그룹화
+2. `45bd587` - feat: testExecutor에 대기 액션 waiting 상태 기록 추가
 
 ---
 
