@@ -67,7 +67,7 @@
 * [[video-timeline-compatibility-fix]]
 * [[step-grouping-wait-actions]]
 * [[video-seek-navigation]]
-* [[video-timeline-seek-fix]]
+* [[highlight-screenshot-refactor]]
 
 ---
 

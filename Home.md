@@ -73,7 +73,7 @@
 * [[video-timeline-compatibility-fix]] - 비디오 타임라인 호환성 수정 (duration 단위, 툴팁)
 * [[step-grouping-wait-actions]] - 대기 액션 스텝 그룹화 (테이블 간소화)
 * [[video-seek-navigation]] - 비디오 시점 이동 (마커/테이블 행 클릭)
-* [[video-timeline-seek-fix]] - 비디오 타임라인 시크 버그 수정 (녹화 시작 시간, React key)
+* [[highlight-screenshot-refactor]] - 하이라이트 스크린샷 리팩토링 (이벤트 기반, 50대 확장성)
 
 ---
 
