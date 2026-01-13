@@ -50,6 +50,7 @@
 * [[multi-user-implementation-plan]] - 다중 사용자 구현 계획 (Step-by-Step)
 * [[parallel-test-execution-architecture]] - 다중 테스트 병렬 실행 아키텍처 (가용성 우선 디스패치)
 * [[legacy-parallel-executor-removal]] - 레거시 parallelExecutor 제거 계획 (큐 시스템 통합)
+* [[legacy-report-system-removal]] - 구 레포트 시스템 완전 삭제 (ParallelReport → TestReports)
 * [[split-execution-and-device-selection]] - 분할 실행 및 디바이스 선택 개선
 * [[queue-sidebar-progress-refactor]] - QueueSidebar 진행률 계산 리팩토링
 
