@@ -46,7 +46,6 @@
 * [[multi-user-implementation-plan]]
 * [[parallel-test-execution-architecture]]
 * [[legacy-parallel-executor-removal]]
-* [[legacy-report-system-removal]]
 * [[split-execution-and-device-selection]]
 * [[queue-sidebar-progress-refactor]]
 
@@ -62,13 +61,13 @@
 ---
 
 ### 리포트/비디오
-* [[metrics-dashboard]]
 * [[video-timeline-feature]]
 * [[test-reports-video-recording]]
 * [[per-scenario-video-recording]]
 * [[video-timeline-compatibility-fix]]
 * [[step-grouping-wait-actions]]
 * [[video-seek-navigation]]
+* [[video-recording-refactor]]
 
 ---
 

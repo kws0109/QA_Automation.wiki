@@ -50,7 +50,6 @@
 * [[multi-user-implementation-plan]] - 다중 사용자 구현 계획 (Step-by-Step)
 * [[parallel-test-execution-architecture]] - 다중 테스트 병렬 실행 아키텍처 (가용성 우선 디스패치)
 * [[legacy-parallel-executor-removal]] - 레거시 parallelExecutor 제거 계획 (큐 시스템 통합)
-* [[legacy-report-system-removal]] - 구 레포트 시스템 완전 삭제 (ParallelReport → TestReports)
 * [[split-execution-and-device-selection]] - 분할 실행 및 디바이스 선택 개선
 * [[queue-sidebar-progress-refactor]] - QueueSidebar 진행률 계산 리팩토링
 
@@ -68,13 +67,13 @@
 
 ## 리포트/비디오
 
-* [[metrics-dashboard]] - 통합 메트릭 대시보드 (KPI, 성공률 추이, 실패 패턴)
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
 * [[test-reports-video-recording]] - TestReports 비디오 녹화 및 ParallelReports 삭제
 * [[per-scenario-video-recording]] - 시나리오별 개별 비디오 녹화
 * [[video-timeline-compatibility-fix]] - 비디오 타임라인 호환성 수정 (duration 단위, 툴팁)
 * [[step-grouping-wait-actions]] - 대기 액션 스텝 그룹화 (테이블 간소화)
 * [[video-seek-navigation]] - 비디오 시점 이동 (마커/테이블 행 클릭)
+* [[video-recording-refactor]] - scrcpy 제거 및 Device App 녹화 방식 개선
 
 ---
 
