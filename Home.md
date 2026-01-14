@@ -62,6 +62,7 @@
 * [[template-image-path-fix]] - 패키지별 템플릿 이미지 경로 수정
 * [[image-recognition-enhancement-plan]] - 이미지 인식 고도화 계획 (게임 엔진 앱 대응)
 * [[opencv-native-installation]] - OpenCV 네이티브 버전 설치 (WASM → Native)
+* [[device-opencv-removal]] - 디바이스 측 OpenCV 매칭 제거 (백엔드 전용 전환)
 
 ---
 
@@ -73,7 +74,6 @@
 * [[video-timeline-compatibility-fix]] - 비디오 타임라인 호환성 수정 (duration 단위, 툴팁)
 * [[step-grouping-wait-actions]] - 대기 액션 스텝 그룹화 (테이블 간소화)
 * [[video-seek-navigation]] - 비디오 시점 이동 (마커/테이블 행 클릭)
-* [[video-recording-refactor]] - scrcpy 제거 및 Device App 녹화 방식 개선
 
 ---
 

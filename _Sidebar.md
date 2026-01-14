@@ -57,6 +57,7 @@
 * [[template-image-path-fix]]
 * [[image-recognition-enhancement-plan]]
 * [[opencv-native-installation]]
+* [[device-opencv-removal]]
 
 ---
 
@@ -67,7 +68,6 @@
 * [[video-timeline-compatibility-fix]]
 * [[step-grouping-wait-actions]]
 * [[video-seek-navigation]]
-* [[video-recording-refactor]]
 
 ---
 
