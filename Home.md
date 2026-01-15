@@ -37,7 +37,6 @@
 * [[node-label-feature]] - 플로우차트 노드에 사용자 정의 라벨 추가
 * [[package-workflow-modal-separation]] - 패키지 기반 워크플로우 및 시나리오 모달 분리
 * [[horizontal-node-layout]] - 노드 에디터 수평 레이아웃 (좌→우 자동 배치)
-* [[node-editor-ux-improvements]] - 노드 에디터 UX 개선 (컨텍스트 메뉴, 자동 연결)
 
 ---
 
@@ -66,6 +65,7 @@
 * [[opencv-native-installation]] - OpenCV 네이티브 버전 설치 (WASM → Native)
 * [[device-opencv-removal]] - 디바이스 측 OpenCV 매칭 제거 (백엔드 전용 전환)
 * [[ocr-text-actions]] - OCR 텍스트 매칭 액션 (Google Cloud Vision API)
+* [[ocr-combined-token-search]] - OCR 인접 토큰 결합 검색 (여러 토큰에 걸친 텍스트 검색)
 
 ---
 

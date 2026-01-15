@@ -34,7 +34,6 @@
 * [[node-label-feature]]
 * [[package-workflow-modal-separation]]
 * [[horizontal-node-layout]]
-* [[node-editor-ux-improvements]]
 
 ---
 
@@ -61,6 +60,7 @@
 * [[opencv-native-installation]]
 * [[device-opencv-removal]]
 * [[ocr-text-actions]]
+* [[ocr-combined-token-search]]
 
 ---
 
