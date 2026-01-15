@@ -49,6 +49,7 @@
 * [[legacy-parallel-executor-removal]]
 * [[split-execution-and-device-selection]]
 * [[queue-sidebar-progress-refactor]]
+* [[editor-test-panel-tap-after-wait]]
 
 ---
 
