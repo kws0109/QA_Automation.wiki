@@ -34,6 +34,7 @@
 * [[node-label-feature]]
 * [[package-workflow-modal-separation]]
 * [[horizontal-node-layout]]
+* [[node-editor-ux-improvements]]
 
 ---
 
