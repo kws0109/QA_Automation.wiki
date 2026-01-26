@@ -49,7 +49,6 @@
 * [[legacy-parallel-executor-removal]]
 * [[split-execution-and-device-selection]]
 * [[queue-sidebar-progress-refactor]]
-* [[editor-test-panel-tap-after-wait]]
 
 ---
 
@@ -62,6 +61,7 @@
 * [[device-opencv-removal]]
 * [[ocr-text-actions]]
 * [[ocr-combined-token-search]]
+* [[image-text-highlight-and-ui-unification]]
 
 ---
 

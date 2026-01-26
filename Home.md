@@ -53,7 +53,6 @@
 * [[legacy-parallel-executor-removal]] - 레거시 parallelExecutor 제거 계획 (큐 시스템 통합)
 * [[split-execution-and-device-selection]] - 분할 실행 및 디바이스 선택 개선
 * [[queue-sidebar-progress-refactor]] - QueueSidebar 진행률 계산 리팩토링
-* [[editor-test-panel-tap-after-wait]] - 에디터 테스트 패널 및 대기 후 탭 기능
 
 ---
 
@@ -67,6 +66,7 @@
 * [[device-opencv-removal]] - 디바이스 측 OpenCV 매칭 제거 (백엔드 전용 전환)
 * [[ocr-text-actions]] - OCR 텍스트 매칭 액션 (Google Cloud Vision API)
 * [[ocr-combined-token-search]] - OCR 인접 토큰 결합 검색 (여러 토큰에 걸친 텍스트 검색)
+* [[image-text-highlight-and-ui-unification]] - 이미지/텍스트 인식 하이라이트 스크린샷 및 UI 스타일 통일
 
 ---
 
