@@ -38,7 +38,6 @@
 ---
 
 ### 테스트 실행 시스템
-* [[schedule-suite-based-rebuild]]
 * [[test-execution-refactoring]]
 * [[test-execution-panel-ui]]
 * [[scenario-execution-tab]]
@@ -67,7 +66,6 @@
 ---
 
 ### 리포트/비디오
-* [[unified-report-ui]]
 * [[video-timeline-feature]]
 * [[test-reports-video-recording]]
 * [[per-scenario-video-recording]]
@@ -82,6 +80,7 @@
 * [[ui-refactoring-patch]]
 * [[test-execution-performance]]
 * [[device-loading-optimization]]
+* [[dashboard-ui-improvements]]
 
 ---
 

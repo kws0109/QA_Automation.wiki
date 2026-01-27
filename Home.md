@@ -42,7 +42,6 @@
 
 ## 테스트 실행 시스템
 
-* [[schedule-suite-based-rebuild]] - 스케줄 관리 Suite 기반 재구축 및 UI 통일
 * [[test-execution-refactoring]] - 테스트 실행 시스템 리팩토링 (Who/What/When 패러다임)
 * [[test-execution-panel-ui]] - 테스트 실행 패널 UI 리팩토링 (가로 배치, 필터링)
 * [[scenario-execution-tab]] - 시나리오 실행 탭 구현
@@ -73,7 +72,6 @@
 
 ## 리포트/비디오
 
-* [[unified-report-ui]] - 테스트 리포트 UI 통합 (시나리오 + Suite)
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
 * [[test-reports-video-recording]] - TestReports 비디오 녹화 및 ParallelReports 삭제
 * [[per-scenario-video-recording]] - 시나리오별 개별 비디오 녹화
@@ -89,6 +87,7 @@
 * [[ui-refactoring-patch]] - Header 간소화 및 레거시 코드 제거
 * [[test-execution-performance]] - 테스트 실행 시작 성능 최적화 (병렬화, 즉시 피드백)
 * [[device-loading-optimization]] - 디바이스 정보 로딩 최적화 (정적/동적 분리, 50대 지원 방안)
+* [[dashboard-ui-improvements]] - 통합 대시보드 UI 개선 (타임라인 스타일, 성공률 차트, PDF 수정)
 
 ---
 
