@@ -285,6 +285,30 @@ R2_PUBLIC_URL=https://reports.your-domain.com
 2. 설정 → 공개 액세스 활성화
 3. 커스텀 도메인 연결 (선택)
 
+### 요청자 멘션 기능
+
+Slack 알림에 테스트 요청자를 자동으로 멘션합니다.
+
+**구현:**
+```typescript
+// Slack ID가 있으면 멘션 형식으로 표시
+const requesterDisplay = options?.requesterSlackId
+  ? `<@${options.requesterSlackId}>`
+  : requesterName;
+```
+
+**알림 메시지 예시:**
+```
+✅ 테스트 성공: 로그인 테스트
+
+시나리오: 5/5 성공
+디바이스: 3/3 성공
+소요 시간: 2분 34초
+요청자: @홍길동    ← 클릭하면 프로필로 이동
+```
+
+---
+
 ### apiClient 마이그레이션
 
 R2 연동 과정에서 발견된 인증 문제도 함께 수정했습니다.
@@ -298,6 +322,26 @@ R2 연동 과정에서 발견된 인증 문제도 함께 수정했습니다.
 | App.tsx | `axios` → `apiClient` |
 | DevicePreview.tsx | `axios.get` → `apiClient.get` |
 | VideoConverter.tsx | `axios.delete` → `apiClient.delete` |
+
+---
+
+## 성능 최적화: 이미지/OCR 로그 레벨
+
+50대 동시 실행 시 로그 부하를 줄이기 위해 이미지 인식/OCR 로그를 `logger.debug`로 변경했습니다.
+
+**변경 파일:**
+- `backend/src/services/imageMatch.ts`
+- `backend/src/services/textMatcher/textMatcher.ts`
+
+**설정 방법:**
+```bash
+# .env
+LOG_LEVEL=INFO      # 프로덕션 (상세 로그 출력 안 함)
+LOG_LEVEL=DEBUG     # 디버깅 시 (모든 로그 출력)
+
+# 특정 모듈만 비활성화
+LOG_DISABLED_MODULES=ImageMatch,TextMatcher
+```
 
 ---
 
