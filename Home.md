@@ -95,6 +95,7 @@
 * [[github-wiki-feature]] - 회고록 자동 Wiki 게시
 * [[eslint-setup-and-launchapp-fix]] - ESLint 설정 및 launchApp packageName 버그 수정
 * [[slack-oauth-login]] - Slack OAuth 로그인 기능 (워크스페이스 기반 인증)
+* [[slack-notification-feature]] - Slack 테스트 결과 알림 기능
 * [[cloud-deployment-proposal]] - 클라우드 배포 제안서 (아키텍처 옵션 분석)
 
 ---
