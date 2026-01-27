@@ -230,12 +230,84 @@ const actionType = (node.params?.actionType as string | undefined) || '';
 
 ---
 
+## Cloudflare R2 연동 (2026-01-27 추가)
+
+### 배경
+
+Slack 알림에 포함된 리포트 링크가 내부 URL(`localhost`)이라서 외부에서 접근 불가능했습니다.
+Cloudflare R2를 활용하여 HTML 리포트를 공개 URL로 제공하도록 개선했습니다.
+
+### R2Uploader 서비스
+
+**파일**: `backend/src/services/r2Uploader.ts`
+
+```typescript
+class R2Uploader {
+  // R2 활성화 여부
+  isEnabled(): boolean
+
+  // HTML 리포트 업로드 → 공개 URL 반환
+  async uploadReport(reportId: string, htmlContent: string, type: 'test' | 'suite'): Promise<string | null>
+
+  // 리포트 삭제
+  async deleteReport(reportId: string, type: 'test' | 'suite'): Promise<boolean>
+}
+```
+
+### 흐름
+
+```
+테스트 완료
+    ↓
+reportExporter.generateHTML() → HTML 생성
+    ↓
+r2Uploader.uploadReport() → R2 업로드
+    ↓
+공개 URL 획득 (https://reports.domain.com/reports/test/{id}.html)
+    ↓
+Slack 알림에 "상세 리포트 보기" 버튼 포함
+```
+
+### R2 설정 방법
+
+```bash
+# .env
+R2_ENABLED=true
+R2_ACCOUNT_ID=your_cloudflare_account_id
+R2_ACCESS_KEY_ID=your_r2_access_key
+R2_SECRET_ACCESS_KEY=your_r2_secret_key
+R2_BUCKET_NAME=qa-reports
+R2_PUBLIC_URL=https://reports.your-domain.com
+```
+
+**Cloudflare 대시보드 설정**:
+1. R2 → 버킷 생성
+2. 설정 → 공개 액세스 활성화
+3. 커스텀 도메인 연결 (선택)
+
+### apiClient 마이그레이션
+
+R2 연동 과정에서 발견된 인증 문제도 함께 수정했습니다.
+
+**문제**: 일부 컴포넌트에서 `axios`를 직접 사용하여 인증 토큰이 전달되지 않음
+
+**해결**: `apiClient` (인터셉터로 토큰 자동 추가) 사용으로 통일
+
+| 파일 | 변경 |
+|------|------|
+| App.tsx | `axios` → `apiClient` |
+| DevicePreview.tsx | `axios.get` → `apiClient.get` |
+| VideoConverter.tsx | `axios.delete` → `apiClient.delete` |
+
+---
+
 ## 향후 개선 가능 사항
 
 1. **알림 템플릿 커스터마이징**: 메시지 형식을 사용자가 설정
 2. **채널 선택**: 테스트별로 다른 채널에 알림
 3. **Discord/Teams 지원**: 다른 메신저 연동
 4. **알림 히스토리**: 전송된 알림 로그 저장
+5. **리포트 자동 삭제**: 오래된 R2 리포트 정리 정책
 
 ---
 
