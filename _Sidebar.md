@@ -80,10 +80,10 @@
 * [[ui-refactoring-patch]]
 * [[test-execution-performance]]
 * [[device-loading-optimization]]
-* [[dashboard-ui-improvements]]
 
 ---
 
 ### 개발 도구/인프라
 * [[github-wiki-feature]]
 * [[eslint-setup-and-launchapp-fix]]
+* [[slack-oauth-login]]
