@@ -67,6 +67,7 @@
 ---
 
 ### 리포트/비디오
+* [[unified-report-ui]]
 * [[video-timeline-feature]]
 * [[test-reports-video-recording]]
 * [[per-scenario-video-recording]]

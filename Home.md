@@ -73,6 +73,7 @@
 
 ## 리포트/비디오
 
+* [[unified-report-ui]] - 테스트 리포트 UI 통합 (시나리오 + Suite)
 * [[video-timeline-feature]] - 비디오 타임라인 마커 기능
 * [[test-reports-video-recording]] - TestReports 비디오 녹화 및 ParallelReports 삭제
 * [[per-scenario-video-recording]] - 시나리오별 개별 비디오 녹화
