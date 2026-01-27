@@ -38,6 +38,7 @@
 ---
 
 ### 테스트 실행 시스템
+* [[schedule-suite-based-rebuild]]
 * [[test-execution-refactoring]]
 * [[test-execution-panel-ui]]
 * [[scenario-execution-tab]]
@@ -49,7 +50,6 @@
 * [[legacy-parallel-executor-removal]]
 * [[split-execution-and-device-selection]]
 * [[queue-sidebar-progress-refactor]]
-* [[execution-center-unified-ui]]
 
 ---
 

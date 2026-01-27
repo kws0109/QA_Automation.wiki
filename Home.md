@@ -42,6 +42,7 @@
 
 ## 테스트 실행 시스템
 
+* [[schedule-suite-based-rebuild]] - 스케줄 관리 Suite 기반 재구축 및 UI 통일
 * [[test-execution-refactoring]] - 테스트 실행 시스템 리팩토링 (Who/What/When 패러다임)
 * [[test-execution-panel-ui]] - 테스트 실행 패널 UI 리팩토링 (가로 배치, 필터링)
 * [[scenario-execution-tab]] - 시나리오 실행 탭 구현
@@ -53,7 +54,6 @@
 * [[legacy-parallel-executor-removal]] - 레거시 parallelExecutor 제거 계획 (큐 시스템 통합)
 * [[split-execution-and-device-selection]] - 분할 실행 및 디바이스 선택 개선
 * [[queue-sidebar-progress-refactor]] - QueueSidebar 진행률 계산 리팩토링
-* [[execution-center-unified-ui]] - 실행 센터 통합 UI 및 Suite 반복/간격 옵션
 
 ---
 
