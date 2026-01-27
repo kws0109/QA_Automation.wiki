@@ -87,3 +87,4 @@
 * [[github-wiki-feature]]
 * [[eslint-setup-and-launchapp-fix]]
 * [[slack-oauth-login]]
+* [[cloud-deployment-proposal]]
