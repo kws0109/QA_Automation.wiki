@@ -142,6 +142,37 @@ frontend/src/components/ScheduleManager/ScheduleManager.css  - 스타일 통일
 
 ---
 
+## 버그 수정
+
+### 세션 유효성 검사 강화 (2026-01-27)
+
+**문제**: 스케줄 실행 시 "WebDriverError: A session is either terminated or not started" 오류 발생
+
+**원인**:
+- `suiteExecutor._executeScenario`에서 `getSessionInfo()`로 세션 존재 여부만 확인
+- 실제 Appium 세션이 죽었는지는 검사하지 않음
+- 세션 정보가 메모리에는 있지만 실제 WebDriver 세션이 종료된 상태
+
+**해결**:
+- `getSessionInfo()` + 수동 생성 → `sessionManager.ensureSession()` 사용
+- `ensureSession()`은 세션 상태를 검증(`checkSessionHealth`)하고 죽은 세션을 자동 재생성
+
+```typescript
+// 변경 전
+let session = sessionManager.getSessionInfo(deviceId);
+if (!session) {
+  session = await sessionManager.createSession(deviceInfo);
+}
+
+// 변경 후
+const session = await sessionManager.ensureSession(deviceInfo);
+```
+
+**영향 받는 파일**:
+- `backend/src/services/suiteExecutor.ts`
+
+---
+
 ## 향후 개선 가능 사항
 
 1. **알림 기능**: 스케줄 실행 완료 시 Slack/Discord 웹훅 알림
