@@ -116,5 +116,10 @@
 
 ---
 
+### 코드 품질
+* [[code-refactoring-2026-01-28]]
+
+---
+
 ### 시스템
 * [[github-wiki-feature]]
