@@ -53,7 +53,7 @@
 * [[legacy-parallel-executor-removal]] - 레거시 parallelExecutor 제거 계획 (큐 시스템 통합)
 * [[split-execution-and-device-selection]] - 분할 실행 및 디바이스 선택 개선
 * [[queue-sidebar-progress-refactor]] - QueueSidebar 진행률 계산 리팩토링
-* [[suite-execution-center-timeline]] - 테스트 스위트, 실행 센터, 비디오 타임라인
+* [[execution-center-unified-ui]] - 실행 센터 통합 UI 및 Suite 반복/간격 옵션
 
 ---
 

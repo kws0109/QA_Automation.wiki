@@ -49,7 +49,7 @@
 * [[legacy-parallel-executor-removal]]
 * [[split-execution-and-device-selection]]
 * [[queue-sidebar-progress-refactor]]
-* [[suite-execution-center-timeline]]
+* [[execution-center-unified-ui]]
 
 ---
 
