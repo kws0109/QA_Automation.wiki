@@ -192,19 +192,64 @@ case 'newCondition': {
 
 ---
 
+## 추가 리팩토링: PerformanceMetricsCollector 통합 (2026-01-28)
+
+### 구현 내용
+
+성능 메트릭 관련 중복 로직을 `PerformanceMetricsCollector`로 통합:
+
+```typescript
+// PerformanceMetricsCollector에 추가된 메서드
+buildStepPerformance(
+  stepDuration: number,
+  isWaitAction: boolean,
+  actionResult: ActionResult | null,
+  nodeParams: Record<string, unknown>
+): StepResult['performance'] | undefined;
+```
+
+### 제거된 중복 코드
+
+| 파일 | 제거된 메서드 | 줄 수 |
+|------|--------------|-------|
+| testExecutor.ts | `_buildStepPerformance()` | 30줄 |
+| testExecutor.ts | `_calculatePerformanceSummary()` | 45줄 |
+| testExecutor.ts | `createStepPerformance()` | 23줄 (미사용) |
+| ScenarioExecutionEngine.ts | `_buildStepPerformance()` | 29줄 |
+
+### 라인 수 변화 (추가)
+
+| 파일 | Before | After | 변화 |
+|------|--------|-------|------|
+| testExecutor.ts | 1,622줄 | 1,512줄 | **-110줄** |
+| ScenarioExecutionEngine.ts | 642줄 | 610줄 | **-32줄** |
+| PerformanceMetricsCollector.ts | 141줄 | 175줄 | +34줄 |
+| **순 감소** | | | **-108줄** |
+
+### 유지보수성 개선 (추가)
+
+| 항목 | Before | After |
+|------|--------|-------|
+| 성능 메트릭 빌드 로직 | 3곳 | **1곳** |
+| 성능 요약 계산 로직 | 2곳 | **1곳** |
+
+---
+
 ## 향후 개선 가능 사항
 
 1. **ExecutionStateManager 완전 통합**
    - 현재 testExecutor가 자체 activeExecutions Map 사용
-   - ExecutionStateManager의 상태 저장소로 통합하면 추가 100줄+ 감소 가능
+   - execute() 메서드 구조 변경 필요 (50+ state 참조)
+   - 리스크 대비 이득이 크지 않아 보류
 
 2. **ScenarioExecutionEngine 활용**
    - executeDeviceScenarios, executeSingleScenarioOnDevice 등 큰 메서드 통합
-   - state 구조 통일 필요
+   - state 구조 통일 및 비디오 녹화 로직 분리 필요
+   - execute() 수정 없이는 불가능
 
-3. **PerformanceMetricsCollector 활용**
-   - 현재 미사용 상태
-   - 성능 메트릭 수집 로직 통합 가능
+3. ~~**PerformanceMetricsCollector 활용**~~ ✅ 완료
+   - ~~현재 미사용 상태~~
+   - ~~성능 메트릭 수집 로직 통합 가능~~
 
 ---
 
