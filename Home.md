@@ -67,6 +67,7 @@
 | [[horizontal-node-layout]] | 수평 노드 레이아웃 |
 | [[node-editor-ux-improvements]] | 노드 에디터 UX 개선 |
 | [[editor-test-panel-tap-after-wait]] | 대기 후 탭 동작 |
+| [[swipe-coordinate-helper]] | 스와이프 좌표 선택 기능 |
 
 ---
 
@@ -187,4 +188,4 @@
 
 ---
 
-*최종 수정일: 2026-01-28*
+*최종 수정일: 2026-01-29*

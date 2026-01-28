@@ -52,6 +52,7 @@
 * [[horizontal-node-layout]]
 * [[node-editor-ux-improvements]]
 * [[editor-test-panel-tap-after-wait]]
+* [[swipe-coordinate-helper]]
 
 ---
 
