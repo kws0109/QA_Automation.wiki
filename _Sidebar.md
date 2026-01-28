@@ -117,6 +117,7 @@
 ---
 
 ### 코드 품질
+* [[code-modularization-2026-01-28]]
 * [[code-refactoring-2026-01-28]]
 
 ---
