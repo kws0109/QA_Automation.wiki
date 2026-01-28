@@ -11,6 +11,7 @@
 | [[phase2-retrospective]] | Phase 2: 다중 디바이스 지원 |
 | [[phase3-retrospective]] | Phase 3: 병렬 실행 통합 리포트 |
 | [[phase4-scheduling-retrospective]] | Phase 4: 스케줄링 기능 |
+| [[phase1-3-refactoring-completion]] | Phase 1-3: 대규모 리팩토링 완료 |
 
 ---
 
@@ -156,8 +157,8 @@
 
 | 문서 | 설명 |
 |------|------|
-| [[code-modularization-2026-01-28]] | 코드 모듈화 (Actions 분리, Context 분리, 컴포넌트 분리) |
-| [[code-refactoring-2026-01-28]] | 코드 리팩토링 (중복 제거, 유틸리티 추출) |
+| [[code-refactoring-2026-01-28]] | 코드 리팩토링 (2026-01-28) |
+| [[code-modularization-2026-01-28]] | 코드 모듈화 (2026-01-28) |
 
 ---
 

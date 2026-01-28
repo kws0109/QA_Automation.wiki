@@ -8,6 +8,7 @@
 * [[phase2-retrospective]]
 * [[phase3-retrospective]]
 * [[phase4-scheduling-retrospective]]
+* [[phase1-3-refactoring-completion]]
 
 ---
 
@@ -117,8 +118,8 @@
 ---
 
 ### 코드 품질
-* [[code-modularization-2026-01-28]]
 * [[code-refactoring-2026-01-28]]
+* [[code-modularization-2026-01-28]]
 
 ---
 
