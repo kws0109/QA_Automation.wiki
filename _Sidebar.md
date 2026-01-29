@@ -48,6 +48,7 @@
 ---
 
 ### 노드 에디터
+* [[node-copy-paste]]
 * [[node-label-feature]]
 * [[horizontal-node-layout]]
 * [[node-editor-ux-improvements]]
@@ -122,7 +123,6 @@
 * [[code-modularization-2026-01-28]]
 * [[action-execution-service-refactoring]]
 * [[suiteexecutor-integration]]
-* [[coordinate-conversion-fix]]
 
 ---
 

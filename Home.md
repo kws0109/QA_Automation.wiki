@@ -63,6 +63,7 @@
 
 | 문서 | 설명 |
 |------|------|
+| [[node-copy-paste]] | 노드 복사/붙여넣기/복제 기능 |
 | [[node-label-feature]] | 노드 라벨 기능 |
 | [[horizontal-node-layout]] | 수평 노드 레이아웃 |
 | [[node-editor-ux-improvements]] | 노드 에디터 UX 개선 |
@@ -161,7 +162,6 @@
 | [[code-modularization-2026-01-28]] | 코드 모듈화 (2026-01-28) |
 | [[action-execution-service-refactoring]] | ActionExecutionService 리팩토링 |
 | [[suiteexecutor-integration]] | SuiteExecutor 점진적 통합 |
-| [[coordinate-conversion-fix]] | 좌표 변환 오류 수정 |
 
 ---
 
