@@ -52,7 +52,6 @@
 * [[horizontal-node-layout]]
 * [[node-editor-ux-improvements]]
 * [[editor-test-panel-tap-after-wait]]
-* [[swipe-coordinate-helper]]
 
 ---
 
@@ -123,6 +122,7 @@
 * [[code-modularization-2026-01-28]]
 * [[action-execution-service-refactoring]]
 * [[suiteexecutor-integration]]
+* [[coordinate-conversion-fix]]
 
 ---
 

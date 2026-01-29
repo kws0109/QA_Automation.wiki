@@ -67,7 +67,6 @@
 | [[horizontal-node-layout]] | 수평 노드 레이아웃 |
 | [[node-editor-ux-improvements]] | 노드 에디터 UX 개선 |
 | [[editor-test-panel-tap-after-wait]] | 대기 후 탭 동작 |
-| [[swipe-coordinate-helper]] | 스와이프 좌표 선택 기능 |
 
 ---
 
@@ -162,6 +161,7 @@
 | [[code-modularization-2026-01-28]] | 코드 모듈화 (2026-01-28) |
 | [[action-execution-service-refactoring]] | ActionExecutionService 리팩토링 |
 | [[suiteexecutor-integration]] | SuiteExecutor 점진적 통합 |
+| [[coordinate-conversion-fix]] | 좌표 변환 오류 수정 |
 
 ---
 
