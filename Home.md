@@ -63,7 +63,6 @@
 
 | 문서 | 설명 |
 |------|------|
-| [[node-copy-paste]] | 노드 복사/붙여넣기/복제 기능 |
 | [[node-label-feature]] | 노드 라벨 기능 |
 | [[horizontal-node-layout]] | 수평 노드 레이아웃 |
 | [[node-editor-ux-improvements]] | 노드 에디터 UX 개선 |
@@ -188,4 +187,4 @@
 
 ---
 
-*최종 수정일: 2026-01-29*
+*최종 수정일: 2026-01-28*

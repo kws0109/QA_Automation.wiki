@@ -48,7 +48,6 @@
 ---
 
 ### 노드 에디터
-* [[node-copy-paste]]
 * [[node-label-feature]]
 * [[horizontal-node-layout]]
 * [[node-editor-ux-improvements]]
