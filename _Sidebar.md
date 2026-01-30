@@ -90,6 +90,7 @@
 * [[metrics-dashboard]]
 * [[dashboard-ui-improvements]]
 * [[step-grouping-wait-actions]]
+* [[screenshot-loading-optimization]]
 
 ---
 

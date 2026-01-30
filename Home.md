@@ -117,6 +117,7 @@
 | [[metrics-dashboard]] | 메트릭 대시보드 |
 | [[dashboard-ui-improvements]] | 대시보드 UI 개선 |
 | [[step-grouping-wait-actions]] | 스텝 그룹화 및 대기 액션 |
+| [[screenshot-loading-optimization]] | 스크린샷 로딩 최적화 (썸네일 + 가상화) |
 
 ---
 
