@@ -126,4 +126,5 @@
 ---
 
 ### 시스템
+* [[server-manager]]
 * [[github-wiki-feature]]
