@@ -129,4 +129,5 @@
 * [[server-manager]]
 * [[external-access-guide]]
 * [[cloudflare-tunnel-setup]]
+* [[cloudflare-tunnel-compatibility]]
 * [[github-wiki-feature]]
