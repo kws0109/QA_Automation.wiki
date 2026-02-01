@@ -136,6 +136,7 @@
 
 ### 시스템
 * [[server-manager]]
+* [[server-manager-cleanup-bugfix]]
 * [[external-access-guide]]
 * [[cloudflare-tunnel-setup]]
 * [[cloudflare-tunnel-compatibility]]

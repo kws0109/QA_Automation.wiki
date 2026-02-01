@@ -172,6 +172,7 @@
 | 문서 | 설명 |
 |------|------|
 | [[server-manager]] | Electron 서버 관리 앱 |
+| [[server-manager-cleanup-bugfix]] | 서버 매니저 종료 버그 수정 |
 | [[external-access-guide]] | 외부 접근 설정 가이드 (LAN) |
 | [[cloudflare-tunnel-setup]] | Cloudflare Tunnel 설정 (인터넷) |
 | [[cloudflare-tunnel-compatibility]] | Cloudflare Tunnel 호환성 개선 |
@@ -203,4 +204,4 @@
 
 ---
 
-*최종 수정일: 2026-01-31*
+*최종 수정일: 2026-02-01*
