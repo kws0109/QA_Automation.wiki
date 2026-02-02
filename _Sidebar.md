@@ -19,6 +19,7 @@
 ---
 
 ### 아키텍처 및 설계
+* [[scalability-50-devices-architecture]]
 * [[multi-user-implementation-plan]]
 * [[multi-user-test-queue-system]]
 * [[parallel-test-execution-architecture]]

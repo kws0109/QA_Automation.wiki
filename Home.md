@@ -19,6 +19,7 @@
 
 | 문서 | 설명 |
 |------|------|
+| [[scalability-50-devices-architecture]] | **50대+ 디바이스 확장 아키텍처** |
 | [[multi-user-implementation-plan]] | 다중 사용자 구현 계획 |
 | [[multi-user-test-queue-system]] | 테스트 큐 시스템 설계 |
 | [[parallel-test-execution-architecture]] | 병렬 테스트 실행 아키텍처 |
@@ -204,4 +205,4 @@
 
 ---
 
-*최종 수정일: 2026-02-01*
+*최종 수정일: 2026-02-03*
