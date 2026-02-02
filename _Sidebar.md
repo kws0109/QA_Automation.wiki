@@ -19,7 +19,6 @@
 ---
 
 ### 아키텍처 및 설계
-* [[scalability-50-devices-architecture]]
 * [[multi-user-implementation-plan]]
 * [[multi-user-test-queue-system]]
 * [[parallel-test-execution-architecture]]
@@ -137,7 +136,6 @@
 
 ### 시스템
 * [[server-manager]]
-* [[server-manager-cleanup-bugfix]]
 * [[external-access-guide]]
 * [[cloudflare-tunnel-setup]]
 * [[cloudflare-tunnel-compatibility]]

@@ -19,7 +19,6 @@
 
 | 문서 | 설명 |
 |------|------|
-| [[scalability-50-devices-architecture]] | **50대+ 디바이스 확장 아키텍처** |
 | [[multi-user-implementation-plan]] | 다중 사용자 구현 계획 |
 | [[multi-user-test-queue-system]] | 테스트 큐 시스템 설계 |
 | [[parallel-test-execution-architecture]] | 병렬 테스트 실행 아키텍처 |
@@ -173,7 +172,6 @@
 | 문서 | 설명 |
 |------|------|
 | [[server-manager]] | Electron 서버 관리 앱 |
-| [[server-manager-cleanup-bugfix]] | 서버 매니저 종료 버그 수정 |
 | [[external-access-guide]] | 외부 접근 설정 가이드 (LAN) |
 | [[cloudflare-tunnel-setup]] | Cloudflare Tunnel 설정 (인터넷) |
 | [[cloudflare-tunnel-compatibility]] | Cloudflare Tunnel 호환성 개선 |
@@ -205,4 +203,4 @@
 
 ---
 
-*최종 수정일: 2026-02-03*
+*최종 수정일: 2026-01-31*
